@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trim&Fit Information System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="brand-wrap">
+        <img src="assets/trimfit-logo.svg" alt="Trim&Fit logo" class="brand-logo" />
+        <h1 class="brand-title">Trim&Fit</h1>
+      </div>
+      <p class="hero-subtitle">
+        View all active promos, pricing, and key benefits in one simple dashboard.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Current Promos</h2>
+        <p class="subtext">
+          Proper assessment required. Results may vary per person. Message us now for limited slots.
+        </p>
+        <div id="promo-list" class="grid"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Pwede Pang Madagdag (Ideas)</h2>
+        <div id="ideas-list" class="ideas-grid"></div>
+      </section>
+
+      <section class="panel email-panel">
+        <h2>Book via Email</h2>
+        <p class="subtext">Sa dulo, dito na sila puwedeng mag-send ng booking request sa email mo.</p>
+
+        <form id="email-booking-form" class="email-form">
+          <label>
+            Your Name
+            <input type="text" id="customerName" required />
+          </label>
+
+          <label>
+            Contact Number
+            <input type="text" id="contactNumber" required />
+          </label>
+
+          <label>
+            Preferred Promo
+            <select id="preferredPromo" required></select>
+          </label>
+
+          <label>
+            Preferred Date
+            <input type="date" id="preferredDate" required />
+          </label>
+
+          <label>
+            Extra Message
+            <textarea id="extraMessage" rows="4" placeholder="Optional notes"></textarea>
+          </label>
+
+          <label>
+            Your Booking Email (palitan mo ito)
+            <input type="email" id="businessEmail" value="trimandfitbooking@gmail.com" required />
+          </label>
+
+          <button type="submit">Send Booking Request via Email</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
